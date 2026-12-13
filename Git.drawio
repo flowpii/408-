@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="AKq4SUEogoXvhg1Np4Nm">
-    <mxGraphModel dx="759" dy="949" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="2000" math="0" shadow="0">
+    <mxGraphModel dx="631" dy="789" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="2000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -11,27 +11,27 @@
           <mxGeometry height="30" width="215" x="325" y="210" as="geometry" />
         </mxCell>
         <mxCell id="UoN7XJcZKyBxUFRjglOM-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2-添加文件：&lt;span style=&quot;background-color: rgb(250, 250, 248); color: rgb(43, 43, 43); font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: start; white-space: pre-wrap;&quot;&gt;git add filename&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="210" x="480" y="330" as="geometry" />
+          <mxGeometry height="30" width="210" x="325" y="440" as="geometry" />
         </mxCell>
         <mxCell id="UoN7XJcZKyBxUFRjglOM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="远程仓库（目的仓库）" vertex="1">
           <mxGeometry height="60" width="120" x="930" y="250" as="geometry" />
         </mxCell>
         <mxCell id="UoN7XJcZKyBxUFRjglOM-6" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" value="本地文件&lt;br&gt;.py / .txt..." vertex="1">
-          <mxGeometry height="50" width="80" x="480" y="380" as="geometry" />
+          <mxGeometry height="50" width="80" x="355" y="370" as="geometry" />
         </mxCell>
-        <mxCell id="UoN7XJcZKyBxUFRjglOM-7" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-6" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="UoN7XJcZKyBxUFRjglOM-1" value="">
+        <mxCell id="UoN7XJcZKyBxUFRjglOM-7" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-8" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="UoN7XJcZKyBxUFRjglOM-1" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="670" y="460" as="sourcePoint" />
             <mxPoint x="720" y="410" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="UoN7XJcZKyBxUFRjglOM-8" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" value="本地文件&lt;br&gt;.py / .txt..." vertex="1">
-          <mxGeometry height="50" width="80" x="515" y="380" as="geometry" />
+          <mxGeometry height="50" width="80" x="390" y="370" as="geometry" />
         </mxCell>
         <mxCell id="UoN7XJcZKyBxUFRjglOM-9" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" value="本地文件&lt;br&gt;.py / .txt..." vertex="1">
-          <mxGeometry height="50" width="80" x="550" y="380" as="geometry" />
+          <mxGeometry height="50" width="80" x="425" y="370" as="geometry" />
         </mxCell>
-        <mxCell id="UoN7XJcZKyBxUFRjglOM-10" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="UoN7XJcZKyBxUFRjglOM-4" value="">
+        <mxCell id="UoN7XJcZKyBxUFRjglOM-10" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="UoN7XJcZKyBxUFRjglOM-4" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="670" y="460" as="sourcePoint" />
             <mxPoint x="720" y="410" as="targetPoint" />
@@ -41,7 +41,16 @@
           <mxGeometry height="30" width="210" x="595" y="240" as="geometry" />
         </mxCell>
         <mxCell id="r3PFyC9nefexJl-Ki-ch-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4-发布版本：&lt;br&gt;克隆库：git clone ssh://example.com/~/www/project.git&lt;br&gt;推送：git push ssh://example.com/~/www/project.git" vertex="1">
-          <mxGeometry height="40" width="320" x="840" y="180" as="geometry" />
+          <mxGeometry height="40" width="320" x="785" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="r3PFyC9nefexJl-Ki-ch-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="5-取回更新：当前分支自动与唯一一个追踪分支进行合并。 git pull" vertex="1">
+          <mxGeometry height="30" width="400" x="780" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="r3PFyC9nefexJl-Ki-ch-3" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-4" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;" target="UoN7XJcZKyBxUFRjglOM-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="710" y="340" as="sourcePoint" />
+            <mxPoint x="760" y="290" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
