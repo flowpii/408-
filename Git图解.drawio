@@ -67,7 +67,7 @@
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="分支仓库test" vertex="1">
           <mxGeometry height="60" width="120" x="370" y="470" as="geometry" />
         </mxCell>
-        <mxCell id="5-vqI-lf2qHMf_xGlYSB-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="创建分支：&lt;div&gt;git branch test&lt;/div&gt;" vertex="1">
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1-创建分支：&lt;div&gt;git branch test&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="110" x="245" y="485" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-9" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="5-vqI-lf2qHMf_xGlYSB-7" value="">
@@ -82,11 +82,17 @@
             <mxPoint x="590" y="550" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="5-vqI-lf2qHMf_xGlYSB-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="切换分支：&lt;div&gt;git checkout test&lt;/div&gt;" vertex="1">
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2-切换分支：&lt;div&gt;git checkout test&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="110" x="280" y="380" as="geometry" />
         </mxCell>
-        <mxCell id="5-vqI-lf2qHMf_xGlYSB-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="合并分支到当前分支：&lt;div&gt;git merge test&lt;/div&gt;" vertex="1">
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3-合并分支到当前分支：&lt;div&gt;git merge test&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="135" x="470" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="350" width="380" x="130" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="分支管理" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="560" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
