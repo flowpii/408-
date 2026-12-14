@@ -82,8 +82,11 @@
             <mxPoint x="590" y="550" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="5-vqI-lf2qHMf_xGlYSB-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="切换分支：git checkout test" vertex="1">
-          <mxGeometry height="60" width="160" x="230" y="370" as="geometry" />
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="切换分支：&lt;div&gt;git checkout test&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="110" x="280" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="合并分支到当前分支：&lt;div&gt;git merge test&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="135" x="470" y="380" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
