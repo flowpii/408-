@@ -68,7 +68,7 @@
           <mxGeometry height="60" width="120" x="370" y="470" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="创建分支：git branch test" vertex="1">
-          <mxGeometry height="30" width="135" x="210" y="485" as="geometry" />
+          <mxGeometry height="30" width="160" x="195" y="485" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-9" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="5-vqI-lf2qHMf_xGlYSB-7" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -83,7 +83,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="切换分支：git checkout test" vertex="1">
-          <mxGeometry height="30" width="135" x="260" y="370" as="geometry" />
+          <mxGeometry height="60" width="160" x="230" y="370" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
