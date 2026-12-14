@@ -4,6 +4,9 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="200" width="270" x="340" y="280" as="geometry" />
+        </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-22" edge="1" parent="1" source="5-vqI-lf2qHMf_xGlYSB-6" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="UoN7XJcZKyBxUFRjglOM-1" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="846" y="440" as="sourcePoint" />
@@ -11,10 +14,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" value="" vertex="1">
-          <mxGeometry height="200" width="250" x="730" y="280" as="geometry" />
-        </mxCell>
-        <mxCell id="5-vqI-lf2qHMf_xGlYSB-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" value="" vertex="1">
-          <mxGeometry height="200" width="270" x="340" y="280" as="geometry" />
+          <mxGeometry height="200" width="300" x="680" y="280" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" value="" vertex="1">
           <mxGeometry height="350" width="475" x="340" y="490" as="geometry" />
@@ -41,7 +41,7 @@
           <mxGeometry height="50" width="150" x="810" y="425" as="geometry" />
         </mxCell>
         <mxCell id="r3PFyC9nefexJl-Ki-ch-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4-发布版本：&lt;br&gt;克隆库：git clone ssh://example.com/~/www/project.git&lt;br&gt;推送到远程仓库：git push ssh://example.com/~/www/project.git" vertex="1">
-          <mxGeometry height="60" width="270" x="980" y="425" as="geometry" />
+          <mxGeometry height="60" width="270" x="990" y="425" as="geometry" />
         </mxCell>
         <mxCell id="r3PFyC9nefexJl-Ki-ch-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="5-取回更新：&lt;div&gt;当前分支自动与唯一一个追踪分支进行合并。&amp;nbsp;&lt;div&gt;git pull&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="250" x="820" y="570" as="geometry" />
@@ -58,20 +58,20 @@
             <mxPoint x="850" y="480" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="5-vqI-lf2qHMf_xGlYSB-3" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-4" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-3" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="UoN7XJcZKyBxUFRjglOM-4" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="820" y="540" as="sourcePoint" />
             <mxPoint x="970" y="480" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-4" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" value="本地文件&lt;br&gt;.py / .txt..." vertex="1">
-          <mxGeometry height="50" width="80" x="440" y="365" as="geometry" />
+          <mxGeometry height="50" width="80" x="415" y="363" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-5" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" value="本地文件&lt;br&gt;.py / .txt..." vertex="1">
-          <mxGeometry height="50" width="80" x="475" y="365" as="geometry" />
+          <mxGeometry height="50" width="80" x="450" y="363" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-6" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" value="本地文件&lt;br&gt;.py / .txt..." vertex="1">
-          <mxGeometry height="50" width="80" x="510" y="365" as="geometry" />
+          <mxGeometry height="50" width="80" x="485" y="363" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="分支仓库test" vertex="1">
           <mxGeometry height="60" width="120" x="580" y="720" as="geometry" />
@@ -104,7 +104,7 @@
           <mxGeometry height="40" width="110" x="655" y="790" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="提交暂存区" vertex="1">
-          <mxGeometry height="60" width="120" x="740" y="360" as="geometry" />
+          <mxGeometry height="60" width="120" x="760" y="358" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="工作区" vertex="1">
           <mxGeometry height="30" width="60" x="340" y="280" as="geometry" />
