@@ -26,7 +26,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="UoN7XJcZKyBxUFRjglOM-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3-提交到暂存区：&lt;span class=&quot;pln&quot; style=&quot;color: rgb(43, 43, 43); font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: start; white-space: pre-wrap; border: 0px; margin: 0px; padding: 0px;&quot;&gt;git commit &lt;/span&gt;&lt;span class=&quot;pun&quot; style=&quot;font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: start; white-space: pre-wrap; border: 0px; margin: 0px; padding: 0px; color: rgb(23, 28, 25);&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;pln&quot; style=&quot;color: rgb(43, 43, 43); font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: start; white-space: pre-wrap; border: 0px; margin: 0px; padding: 0px;&quot;&gt;a &lt;/span&gt;&lt;span class=&quot;pun&quot; style=&quot;font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: start; white-space: pre-wrap; border: 0px; margin: 0px; padding: 0px; color: rgb(23, 28, 25);&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;pln&quot; style=&quot;color: rgb(43, 43, 43); font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: start; white-space: pre-wrap; border: 0px; margin: 0px; padding: 0px;&quot;&gt;m &lt;/span&gt;&lt;span class=&quot;str&quot; style=&quot;font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: start; white-space: pre-wrap; border: 0px; margin: 0px; padding: 0px; color: rgb(178, 106, 94);&quot;&gt;&quot;Changed some files&quot;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="150" x="480" y="210" as="geometry" />
+          <mxGeometry height="50" width="150" x="480" y="180" as="geometry" />
         </mxCell>
         <mxCell id="r3PFyC9nefexJl-Ki-ch-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4-发布版本：&lt;br&gt;克隆库：git clone ssh://example.com/~/www/project.git&lt;br&gt;推送到远程仓库：git push ssh://example.com/~/www/project.git" vertex="1">
           <mxGeometry height="60" width="270" x="770" y="175" as="geometry" />
@@ -44,7 +44,7 @@
           <mxGeometry height="30" width="210" x="300" y="100" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="提交暂存区" vertex="1">
-          <mxGeometry height="60" width="120" x="640" y="220" as="geometry" />
+          <mxGeometry height="60" width="120" x="640" y="200" as="geometry" />
         </mxCell>
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-2" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="5-vqI-lf2qHMf_xGlYSB-1" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
