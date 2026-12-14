@@ -64,6 +64,27 @@
         <mxCell id="5-vqI-lf2qHMf_xGlYSB-6" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" value="本地文件&lt;br&gt;.py / .txt..." vertex="1">
           <mxGeometry height="50" width="80" x="400" y="140" as="geometry" />
         </mxCell>
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="分支仓库test" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="创建分支：git branch test" vertex="1">
+          <mxGeometry height="30" width="135" x="210" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-9" edge="1" parent="1" source="UoN7XJcZKyBxUFRjglOM-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="5-vqI-lf2qHMf_xGlYSB-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="360" as="sourcePoint" />
+            <mxPoint x="520" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-11" edge="1" parent="1" source="5-vqI-lf2qHMf_xGlYSB-7" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" target="UoN7XJcZKyBxUFRjglOM-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="390" as="sourcePoint" />
+            <mxPoint x="590" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-vqI-lf2qHMf_xGlYSB-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="切换分支：git checkout test" vertex="1">
+          <mxGeometry height="30" width="135" x="260" y="370" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
